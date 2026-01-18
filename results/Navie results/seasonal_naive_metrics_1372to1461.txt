@@ -1,0 +1,14 @@
+Seasonal Naive Forecasting Results
+Sample Range: 1372 to 1461
+Date Range: 2016-10-04 00:00:00 to 2017-01-01 00:00:00
+Total Samples: 90
+Target: meantemp
+========================================
+Performance Metrics:
+--------------------
+MAE: 2.453597
+MSE: 9.235147
+RMSE: 3.038939
+MAPE: 11.859908
+ME: -2.192541
+R2: 0.610727
